@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:suil-o-2026-nonregular-distance-spectrum:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+      },
+      "lineage": "collected:suil-o-2026-nonregular-distance-spectrum:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "suil-o-2026-nonregular-distance-spectrum",
+      "scope": "in_scope",
+      "statement": "For each power of two $d\\ge64$,\nthere are $n>d+1$ and $c>0$ such that at least $2^{2^{d/2}}$ pairwise\nnonisomorphic connected bipartite graphs on $n$ vertices have diameter $d$,\nexactly $d+1$ distinct transmissions and distance characteristic polynomial\n\\[\n  \\lambda^{n-d-1}(\\lambda+c)^d(\\lambda-dc).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Suil O's question on three distance eigenvalues",
+      "toolchain": null,
+      "version": 2,
+      "work": "suil-o-2026-nonregular-distance-spectrum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:suil-o-2026-nonregular-distance-spectrum:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+      },
+      "lineage": "collected:suil-o-2026-nonregular-distance-spectrum:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "suil-o-2026-nonregular-distance-spectrum",
+      "scope": "in_scope",
+      "statement": "Let $d\\ge64$ be a power of two, $L=d(d-1)$ and $0\\le w\\le d$ even.\nAmong the zero-sum $w$-subsets of $\\mathbb F_d$, at least $B_w/L$\norbits under the invertible affine maps have size $L$, where\n\\[\n B_w=\\frac{\\binom dw+(d-1)(-1)^{w/2}\\binom{d/2}{w/2}}{d}\n        -(L-1)2^{d/2}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Suil O's question on three distance eigenvalues",
+      "toolchain": null,
+      "version": 2,
+      "work": "suil-o-2026-nonregular-distance-spectrum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:suil-o-2026-nonregular-distance-spectrum:2:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+      },
+      "lineage": "collected:suil-o-2026-nonregular-distance-spectrum:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "suil-o-2026-nonregular-distance-spectrum",
+      "scope": "in_scope",
+      "statement": "Let $d\\ge64$ be a power of two. From the binary cube with coordinates\nin $\\mathbb F_d$ delete any nonempty collection of even zero-sum subsets.\nThe induced graph on the remaining vertices is connected and primitive.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Suil O's question on three distance eigenvalues",
+      "toolchain": null,
+      "version": 2,
+      "work": "suil-o-2026-nonregular-distance-spectrum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:suil-o-2026-nonregular-distance-spectrum:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+      },
+      "lineage": "collected:suil-o-2026-nonregular-distance-spectrum:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "suil-o-2026-nonregular-distance-spectrum",
+      "scope": "in_scope",
+      "statement": "For each power of two $d\\ge64$ there is a primitive connected graph of\ndiameter $d$ with unequal transmissions whose distance matrix $D$ has\nthree distinct eigenvalues with middle value zero and satisfies\n$\\mathbf1\\perp\\ker D$ for the all-ones vector $\\mathbf1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Suil O's question on three distance eigenvalues",
+      "toolchain": null,
+      "version": 2,
+      "work": "suil-o-2026-nonregular-distance-spectrum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:suil-o-2026-nonregular-distance-spectrum:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+      },
+      "lineage": "collected:suil-o-2026-nonregular-distance-spectrum:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "suil-o-2026-nonregular-distance-spectrum",
+      "scope": "in_scope",
+      "statement": "For each power of two $d\\ge64$ there is a primitive connected\ntransmission-regular graph of order $n\\ge2^{d-1}$ with distance\neigenvalues $\\rho=dn/2$, $0$ and $-c=-n/2$ of multiplicities\n$1,n-d-1,d$, respectively. Thus infinitely many such graphs have $c/n=1/2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A negative answer to Suil O's question on three distance eigenvalues",
+      "toolchain": null,
+      "version": 2,
+      "work": "suil-o-2026-nonregular-distance-spectrum"
+    }
+  ]
+}

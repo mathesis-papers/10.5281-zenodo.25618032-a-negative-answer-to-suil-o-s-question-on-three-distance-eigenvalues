@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A negative answer to Suil O's question on three distance eigenvalues},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Distance spectra of induced subgraphs of cubes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A negative answer to Suil O's question on\\ three distance eigenvalues}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Suil O's question (arXiv:2611.00126v1, \S4, p.~10) negatively
+by deleting codewords from binary cubes. For every power of two $d\ge64$,
+we construct at least $2^{2^{d/2}}$ pairwise nonisomorphic connected
+bipartite graphs of diameter $d$ with the same three distance eigenvalues
+including multiplicities, middle eigenvalue zero and exactly $d+1$
+distinct transmissions. Their distance kernels are orthogonal to the
+all-ones vector, answering Eriksson's OP1. For OP3, halved cubes already
+give infinitely many primitive transmission-regular graphs at ratio
+$c/n=1/4$. Deleting the entire code gives a family at $c/n=1/2$,
+where $-c$ is the negative distance eigenvalue and $n$ the order.
+\end{abstract}
+
+\section{The question}
+
+For a finite connected simple graph, the distance matrix $D$ records lengths
+of shortest paths. Its row sums are the vertex transmissions. A graph is
+transmission-regular if they are equal. Suil O \cite[\S4, p.~10]{O} writes,
+``We ask whether $G_{36}$ and $G_{55}$ are the only connected graphs with
+exactly three distinct distance eigenvalues, the middle one being $0$, that
+are not transmission-regular.'' We give examples of unbounded diameter.
+
+O obtains $G_{36}$ and $G_{55}$ by Seidel switching a column of the
+$6\times6$ lattice graph and the pairs through one point of the triangular
+graph $T(11)$, respectively \cite[pp.~2--3]{O}. Hayat, Javaid and Koolen
+already gave the first switch \cite[arXiv version, \S5.4, p.~8]{H}. A star in
+$K_{6,6}$ is a line in its line graph. Both switches have diameter two. O's classification
+\cite[Theorem~1.3, p.~3]{O} assumes diameter two and an equitable switch of
+a connected strongly regular graph with least eigenvalue $-2$.
+We instead start with a hypercube, one of the Hamming graphs in
+Koolen, Hayat and Iqbal's broader classification problem
+\cite[Problem~6.1, p.~9]{K}. Deletion preserves the metric if the removed
+vertices are sufficiently far apart. The choice of their weights controls
+the spectrum.
+
+\begin{theorem}\label{main}
+For each power of two $d\ge64$,
+there are $n>d+1$ and $c>0$ such that at least $2^{2^{d/2}}$ pairwise
+nonisomorphic connected bipartite graphs on $n$ vertices have diameter $d$,
+exactly $d+1$ distinct transmissions and distance characteristic polynomial
+\[
+  \lambda^{n-d-1}(\lambda+c)^d(\lambda-dc).
+\]
+\end{theorem}
+
+\noindent
+In particular these graphs are not distance-regular, since fixed
+distance-layer sizes at every vertex would give constant transmission.
+The theorem adds examples to Problem~6.1. It leaves the full classification
+and the restriction of O's question to diameter two undecided.
+
+\section{Deleting affine orbits}
+
+Let $d\ge64$ be a power of two and $F=\mathbb F_d$. Identify a binary word
+$x$ with its support in $F$ and write $w=|x|$ for its weight.
+Join words differing in one coordinate. We delete words from
+\[
+ \mathcal C=\{x\subseteq F: |x|\text{ is even and }\textstyle\sum_{i\in x}i=0\}.
+\]
+Two distinct codewords differ in at least four positions. Indeed their
+symmetric difference has even size and sum zero in characteristic two,
+and two distinct elements cannot sum to zero. Consequently the induced graph
+on the remaining words preserves Hamming distance. At distance at least two
+from a target, the possible first steps toward it lead to words pairwise at
+distance two, so at most one is missing. Iterating and taking the final edge
+gives a shortest path. Parity gives a bipartition.
+
+The $L=d(d-1)$ maps $i\mapsto\alpha i+\beta$ with $\alpha\ne0$ preserve
+$\mathcal C$ because each support has even size. They act transitively on
+ordered pairs of distinct coordinates, since the two images determine
+$\alpha,\beta$ uniquely. We use free orbits, those of size $L$.
+
+\begin{lemma}\label{capacity}
+Let $d\ge64$ be a power of two, $L=d(d-1)$ and $0\le w\le d$ even.
+Among the zero-sum $w$-subsets of $\mathbb F_d$, at least $B_w/L$
+orbits under the invertible affine maps have size $L$, where
+\[
+ B_w=\frac{\binom dw+(d-1)(-1)^{w/2}\binom{d/2}{w/2}}{d}
+        -(L-1)2^{d/2}.
+\]
+\end{lemma}
+\begin{proof}
+Average $(-1)^{\ell(\sum_{i\in x} i)}$ over the $d$ binary linear forms
+$\ell:F\to\mathbb F_2$. This is the zero-sum indicator, since a form taking
+value one on a nonzero sum pairs opposite signs by translation. Summing
+over $w$-sets gives the average coefficient of $t^w$ in
+$\prod_{i\in F}(1+(-1)^{\ell(i)}t)$. The zero form gives $(1+t)^d$ and
+each other form gives $(1-t^2)^{d/2}$ by equal fiber sizes.
+Each nonidentity affine map fixes at most one coordinate, hence has at most
+$\lfloor 1+(d-1)/2\rfloor=d/2$ cycles. Its fixed words are constant on
+cycles. Subtracting the union bound for these words proves the claim.
+\end{proof}
+
+Choose three distinct even weights $0<w_j<d$ indexed by $j=-1,0,1$.
+Put $r_j=d-2w_j$. Delete $k_j$ free orbits of weight $w_j$ from $\mathcal C$. The resulting
+graph contains every weight, since exchanging one element of any deleted
+word gives a word outside $\mathcal C$. In particular the empty and full
+sets survive, giving diameter $d$. Define
+\begin{equation}\label{mom}
+ n=2^d-L\sum_j k_j,\qquad T=(d-1)\sum_j r_j k_j,\qquad
+ u=-\sum_j(r_j^2-d)k_j.
+\end{equation}
+
+\section{Matching the eigenvalues}
+
+Let $H$ be the $n\times d$ matrix of signs $H_{xi}=(-1)^{\mathbf1_{i\in x}}$
+on surviving words. Write $\mathbf1$ and $J$ for all-ones vectors and
+matrices of the indicated dimensions. Each deleted row at weight $w_j$
+has sum $r_j$ and sum of products over ordered distinct coordinates
+$r_j^2-d$. On an orbit these totals distribute evenly by double transitivity.
+In the full cube each column sum and each inner product of distinct columns
+vanishes by flipping one bit. Subtracting the deleted rows gives
+\[
+ H^\top\mathbf1=-T\mathbf1,\qquad H^\top H=(n-u)I+uJ,\qquad
+ 2D=dJ-HH^\top,
+\]
+where the last identity counts disagreements. Thus a vertex of weight $w$
+has transmission $(dn+T(d-2w))/2$, giving exactly $d+1$ values if $T>0$.
+
+Suppose $n>d+1$, $n>u>0$, $T>0$ and
+\begin{equation}\label{balance}
+ dT^2=((d+1)n-u)u.
+\end{equation}
+Put $c=(n-u)/2$. For vectors $v\perp\mathbf1$ in $\mathbb R^d$,
+$2DHv=-2cHv$ and $\|Hv\|^2=2c\|v\|^2$, giving $d-1$ dimensions.
+Orthogonal to these lie $\mathbf1$ and $h=H\mathbf1$, independent since the
+row sums vary. On this ordered basis $2D$ has matrix
+\[
+ \begin{pmatrix}dn&-d^2T\\T&-n-(d-1)u\end{pmatrix}.
+\]
+Its trace is $2(d-1)c$ and its determinant is $-4dc^2$ by
+\eqref{balance}, so its eigenvalues are $2dc$ and $-2c$.
+The orthogonal complement of all $d+1$ dimensions is killed by $2D$
+since it is orthogonal to $\mathbf1$ and every column of $H$.
+
+\paragraph{Choosing integer parameters.}
+Take positive integers $a,b,z$ with $a>b=d-1$. Put
+\[
+ A=da^2+b^2,\quad P=(d+1)ab,\quad
+ n=Az,\quad T=Pz,\quad u=(d+1)b^2z.
+\]
+Then $(d+1)n-u=d(d+1)a^2z$, giving \eqref{balance}, and $n-u=d(a^2-b^2)z>0$.
+
+\section{Three symmetric layers}
+
+Take $R=d/8$ and $r_j=jR$. The weights $(d-jR)/2$ are even.
+The moment equations \eqref{mom} now separate into a total, a difference
+and an outer sum:
+\begin{equation}\label{xyz}
+ X=\frac{2^d-n}{L},\qquad Y=\frac{T}{bR},\qquad Z=\frac{dX-u}{R^2}.
+\end{equation}
+Indeed, choosing $k_{\pm1}=(Z\pm Y)/2$ and $k_0=X-Z$ gives
+$\sum k_j=X$, $\sum r_jk_j=RY$ and $\sum r_j^2k_j=R^2Z$.
+We arrange $B_{w_j}>2Lk_j>0$ in every layer, leaving freedom to
+vary the deleted orbits.
+
+\paragraph{Diameter 64.}
+Set $a=33554176$ and $z=256$. Substitution gives
+\[
+\begin{array}{c|rrr}
+w_j&36&32&28\\\hline
+k_j&8138752&1031940&69800824832\\
+\lfloor\log_2 B_{w_j}\rfloor&53&54&53
+\end{array}
+\]
+Here $2L<2^{13}$ and each count is below $2^{37}$.
+
+\paragraph{All powers of two $d\ge128$.}
+Write $h=2^{d/4}$ and choose $a=h-L/8$, $z=h^2/d$.
+Then $h\ge d^4$ (true at 128 and preserved by doubling $d$).
+In particular $a>b$ and $n>d+1$, as also holds at 64. Expanding $n$ gives
+\[
+ X=h^2\left(\frac h4-\frac L{64}-\frac b{d^2}\right),\quad
+ RY=(1+1/d)ah^2,\quad u=(1+1/d)b^2h^2.
+\]
+These formulas make $X,Y,Z$ even integers, since $h^2$ is divisible by
+$2d^4$ and all denominators are powers of two dividing $d^4$ even after
+the divisions by $R$ or $R^2$ in \eqref{xyz}. They also give
+\[
+ h^3/5<X<h^3/4,\qquad 0<RY<2h^3,\qquad 0<u<2d^2h^2<h^3.
+\]
+Thus $Z\le64X/d\le X/2$. More precisely $RY\le(129/128)h^3$,
+so $R^2Y\le129dh^3/1024<(d/5-1)h^3<R^2Z$.
+This proves positivity.
+
+Moving from the central binomial coefficient by at most $d/16$ steps,
+each successive ratio is at least $7/9>2^{-1/2}$. Since the central
+coefficient is at least $2^d/(d+1)$, Lemma~\ref{capacity} gives
+\[
+ B_{w_j}\ge\frac{2^{31d/32}}{d(d+1)}-d^2 2^{d/2}
+ >\tfrac12 d^2 h^3>2Lk_j.
+\]
+For the middle inequality, $2^{7d/32}\ge d^4$ at 128 and thereafter
+by doubling. Dividing the lower bound by $d^2h^3$ therefore gives
+at least $d/(d+1)-1/h>1/2$.
+
+\paragraph{Counting isomorphism classes.}
+In each layer pair up $2k_j$ free orbits and choose one from each pair.
+The $2^X$ resulting vertex sets all have the same $n,T,u$. Isomorphisms
+preserve transmissions, hence weights, and thus permute the singletons.
+Since the distance to $\{i\}$ is $|x|+1-2\mathbf1_{i\in x}$, this
+permutation determines the image of every word. There are at least
+$2^X/d!$ classes. At 64 the table gives $X>2^{33}$. For $d\ge128$,
+$X>h^3/5$ and $\log_2(d!)\le d\log_2 d<h^2$ give at least
+$2^{h^3/8}$ classes. Both bounds imply Theorem~\ref{main}.
+
+\section{Two questions of Eriksson}
+
+Eriksson \cite[Theorem~2.3, p.~5]{E} uses the projection of $\mathbf1$
+onto $\ker D$ to obstruct Cartesian products. A Cartesian product has
+vertices $(x,y)$, with edges changing one coordinate along an edge of
+its factor. Call a graph primitive if it admits no such decomposition
+with both factors of order at least two.
+
+\begin{lemma}\label{prime}
+Let $d\ge64$ be a power of two. From the binary cube with coordinates
+in $\mathbb F_d$ delete any nonempty collection of even zero-sum subsets.
+The induced graph on the remaining vertices is connected and primitive.
+\end{lemma}
+\begin{proof}
+Each surviving vertex loses at most one neighbour by separation.
+The two parity classes have different sizes because all deletions have
+even weight. If there were a nontrivial Cartesian decomposition, both
+factors would be connected and bipartite by connectedness and restriction
+to their copies. Degrees add, so the differences between maximum and
+minimum degree also add. Their sum is at most one. One factor must be
+regular of positive degree and hence has equal part sizes by edge
+counting. Colouring by the sum of the factor colours modulo two now
+gives equal part sizes in the product, contradicting uniqueness of the
+bipartition up to interchange.
+\end{proof}
+
+Eriksson \cite[\S5, OP1, p.~12]{E} asks whether the all-ones vector
+can be orthogonal to the distance kernel when transmissions differ and
+the three distance eigenvalues have middle value zero.
+
+\begin{corollary}[Answer to OP1]\label{kernel}
+For each power of two $d\ge64$ there is a primitive connected graph of
+diameter $d$ with unequal transmissions whose distance matrix $D$ has
+three distinct eigenvalues with middle value zero and satisfies
+$\mathbf1\perp\ker D$ for the all-ones vector $\mathbf1$.
+\end{corollary}
+\begin{proof}
+In every graph constructed in Theorem~\ref{main} the empty and full
+words survive. Their distance columns sum to
+$d\mathbf1$, so $\mathbf1\in\operatorname{im}D=(\ker D)^\perp$ by
+symmetry. Lemma~\ref{prime} gives primitivity.
+\end{proof}
+
+\newpage
+\paragraph{Primitive graphs at two ratios.}
+Eriksson \cite[\S5, OP3, p.~13]{E} asks whether a fixed ratio $c/n$
+can occur for infinitely many primitive transmission-regular graphs
+of order $n$ with distance spectrum consisting of a positive eigenvalue,
+$0$ and $-c$, allowing also complete graphs with $c=1$. The halved cubes listed
+by Koolen, Hayat and Iqbal \cite[Problem~6.1, p.~9]{K} already give
+the infinite alternative at $c/n=1/4$.
+
+Indeed, for $m\ge4$ take the $n=2^{m-1}$ even binary words of length
+$m$, adjacent at Hamming distance two. Pairing differing positions gives
+graph distance half the Hamming distance. For their sign matrix $H$,
+each pair of bits is uniform since the remaining $m-2$ bits have prescribed
+parity. Hence $H^\top\mathbf1=0$, $H^\top H=nI$ and $4D=mJ-HH^\top$.
+The constant vector, the columns of $H$ and their common orthogonal
+complement give eigenvalues $mn/4,-n/4,0$, respectively. At every
+vertex the neighbours correspond to pairs of positions, adjacent when
+they intersect. This local graph $T(m)$ is connected, since a pair
+meeting two disjoint pairs joins them by a path of length two.
+In a nontrivial connected Cartesian product the neighbours in different
+factor directions have no edges between them. Thus halved cubes are
+primitive. The following construction realizes a second ratio.
+
+\begin{corollary}[A second ratio for OP3]\label{ratio}
+For each power of two $d\ge64$ there is a primitive connected
+transmission-regular graph of order $n\ge2^{d-1}$ with distance
+eigenvalues $\rho=dn/2$, $0$ and $-c=-n/2$ of multiplicities
+$1,n-d-1,d$, respectively. Thus infinitely many such graphs have $c/n=1/2$.
+\end{corollary}
+\begin{proof}
+For each power of two $d\ge64$ delete all of $\mathcal C$. Each
+coordinate pair takes its four binary values equally often on this
+code. Indeed, for coordinates $i\ne j$, choose distinct $p,q$ outside
+$\{i,j\}$ with $p+q\ne i+j$ (at most one further exclusion for $q$).
+The four distinct points $i,p,q,i+p+q$ avoid $j$ and form a codeword.
+Symmetric difference with this word flips just the first of the two
+specified bits. Interchanging $i,j$ gives the other flip.
+The surviving words therefore have the same pairwise balance, so
+$H^\top\mathbf1=0$ and $H^\top H=nI$. Thus $2D=dJ-HH^\top$
+has eigenvalues $dn$ on $\mathbf1$, $-n$ on the column space of $H$
+and zero on their orthogonal complement. All odd words survive, so
+$n\ge2^{d-1}>d+1$. The graphs are primitive by Lemma~\ref{prime}
+and have unbounded orders.
+\end{proof}
+
+Both cube-deletion families are bipartite. Within each family the
+examples agree on transmission regularity. Across the two families
+$c/n$ differs since $u>0$ in Theorem~\ref{main}. Thus these pairs give
+neither contrast sought in \cite[Problems~6.3 and 6.4, p.~9]{K}.
+
+\newpage
+\section{Scope of the formal result}
+
+A second choice for $d=256$ uses $r_j=16+4j$, $a=2^{44}$ and
+$z=2^{160}-65\cdot2^{122}+1280$. Keep $X=(2^d-n)/L$ and now set
+$Y=(T/b-16X)/4$, $Z=(-u-128Y)/16$ by expanding \eqref{mom}.
+Again $k_{\pm1}=(Z\pm Y)/2$, $k_0=X-Z$. At weights $122,120,118$,
+respectively, the integer parts of $\log_2 k_j$ are $206,207,205$,
+and those of $\log_2 B_{w_j}$ are $243,242,242$. The accompanying
+\texttt{check.py} checks integrality, capacity and the moment equations
+for this choice and the symmetric layers at $64,128,256$.
+
+The Lean theorem \texttt{result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean}{\texttt{Refutation.lean}}
+gives the negative answer to O's question using this second choice.
+Its \texttt{section4\_counterexample} gives a connected graph of order
+$n>257$ with unequal transmissions and the stated polynomial for $d=256$
+and some $c>0$. In that file \texttt{field256\_codeLayer\_count}
+proves the even-weight layer formula for $d=256$ and
+\texttt{capacities} bounds $Lk_j$ by $B_{w_j}$ for the second choice.
+The stronger inequalities $2Lk_j<B_{w_j}$ for that choice are finite
+integer checks.
+Lemma~\ref{capacity} for general $d$, including its cycle bound, has
+only the written proof in Section~2.
+In \href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/AffineLayers.lean}{\texttt{AffineLayers.lean}},
+the theorem \texttt{extendedCode\_separated} gives code separation.
+The theorem \texttt{select\_affine\_orbits} supplies invariant sets of
+prescribed size when sufficiently many free words are available.
+In \href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/CubeMetric.lean}{\texttt{CubeMetric.lean}},
+\texttt{survivingCube\_dist} identifies graph and Hamming distances,
+and \texttt{survivingCube\_exact} derives the spectral and transmission
+conclusions from the sign moments. The arguments above for exact diameter,
+bipartiteness, the full transmission count, unbounded dimensions and the
+number of isomorphism classes are written proofs, as are the symmetric
+layer construction and the results of Section~5.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{E} L. Eriksson,
+\emph{Cartesian Ratio-Matching Closure, Kernel-Projection Obstructions,
+and $E_r$-Equitable Complex Seidel-Switching Families for Distance
+Spectrum $\{\rho,0,-c\}$},
+\href{https://airr.science/papers/ARR-2026-50GYXTNMTH87HTDY/ARR-2026-50GYXTNMTH87HTDY-v1.pdf}{AIRR, ARR-2026-50GYXTNMTH87HTDY, v1} (2 December 2026).
+\bibitem{H} S. Hayat, M. Javaid and J. H. Koolen,
+\emph{Graphs with two main and two plain eigenvalues},
+Appl. Anal. Discrete Math. 11 (2017), 244--257.
+\href{https://doi.org/10.2298/AADM1702244H}{doi:10.2298/AADM1702244H}.
+\href{https://arxiv.org/pdf/1612.00589v1\#page=8}{arXiv:1612.00589v1} (2016).
+\bibitem{K} J.~H. Koolen, S.~Hayat and Q.~Iqbal,
+\emph{Hypercubes are determined by their distance spectra},
+Linear Algebra Appl. 505 (2016), 97--108.
+\href{https://arxiv.org/abs/1512.04160v3}{arXiv:1512.04160v3} (2016).
+\bibitem{O} Suil O,
+\emph{Graphs with three distinct distance eigenvalues, one of which is zero},
+\href{https://arxiv.org/abs/2611.00126v1}{arXiv:2611.00126v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

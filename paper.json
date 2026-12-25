@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 89680,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "10f96ad077e70591ccdf7a34d554028a30d6d431152c1883d1b797c32857f3b6",
+      "sha256": "10f96ad077e70591ccdf7a34d554028a30d6d431152c1883d1b797c32857f3b6"
+    },
+    "source": {
+      "bytes": 9485,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7f86a22d0eec359f86a49122a619cccb0c892422548040f0e568c2682ad3cab6",
+      "sha256": "7f86a22d0eec359f86a49122a619cccb0c892422548040f0e568c2682ad3cab6"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Suil O's question (arXiv:2611.00126v1, §4, p. 10) negatively by deleting codewords from binary cubes. For every power of two d ≥ 64, we construct at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite graphs of diameter d with the same three distance eigenvalues including multiplicities, middle eigenvalue zero and exactly d+1 distinct transmissions. Their distance kernels are orthogonal to the all-ones vector, answering Eriksson's OP1. For OP3, halved cubes already give infinitely many primitive transmission-regular graphs at ratio c/n = 1/4. Deleting the entire code gives a family at c/n = 1/2, where −c is the negative distance eigenvalue and n the order.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "806bbaa02ba8a926d25aee810c677646f47e5e3d",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 89680,
+      "sha256": "10f96ad077e70591ccdf7a34d554028a30d6d431152c1883d1b797c32857f3b6",
+      "url": "/api/v1/collected-papers/suil-o-2026-nonregular-distance-spectrum/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T01:18:18.894691642Z",
+    "record": "suil-o-2026-nonregular-distance-spectrum",
+    "repository_name": "10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues",
+    "source": {
+      "bytes": 9485,
+      "sha256": "7f86a22d0eec359f86a49122a619cccb0c892422548040f0e568c2682ad3cab6",
+      "url": "/api/v1/collected-papers/suil-o-2026-nonregular-distance-spectrum/files/source?version=2"
+    },
+    "title": "A negative answer to Suil O's question on three distance eigenvalues",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T01:18:18.894691642Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "suil-o-2026-nonregular-distance-spectrum"
+  }
+}

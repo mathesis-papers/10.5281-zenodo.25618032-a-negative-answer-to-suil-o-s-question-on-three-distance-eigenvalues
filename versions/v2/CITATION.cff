@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A negative answer to Suil O's question on three distance eigenvalues"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=2"
+license: "CC-BY-4.0"
