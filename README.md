@@ -5,13 +5,15 @@
 We answer Suil O's question (arXiv:2611.00126v1, §4, p. 10) negatively by deleting codewords from binary cubes. For every power of two d ≥ 64, we construct at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite graphs of diameter d with the same three distance eigenvalues including multiplicities, middle eigenvalue zero and exactly d+1 distinct transmissions. Their distance kernels are orthogonal to the all-ones vector, answering Eriksson's OP1. For OP3, halved cubes already give infinitely many primitive transmission-regular graphs at ratio c/n = 1/4. Deleting the entire code gives a family at c/n = 1/2, where −c is the negative distance eigenvalue and n the order.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25618033](https://doi.org/10.5281/zenodo.25618033)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25618032](https://doi.org/10.5281/zenodo.25618032)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [suil-o-2026-nonregular-distance-spectrum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to Suil O's question on three distance eigenvalues. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=2
+Haobo Ma, Wenlin Zhang (2026). A negative answer to Suil O's question on three distance eigenvalues. Mathesis, version 2. https://doi.org/10.5281/zenodo.25618033
 
 ## Statement progress
 
