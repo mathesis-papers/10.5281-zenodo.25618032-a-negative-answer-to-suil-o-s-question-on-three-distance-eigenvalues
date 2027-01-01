@@ -1,19 +1,17 @@
-# A negative answer to Suil O's question on three distance eigenvalues
+# A diameter-two classification through order 100 extending Ma and Zhang's answer to Suil O's question on three distance eigenvalues
 
 **Authors:** Haobo Ma, Wenlin Zhang
 
-We answer Suil O's question (arXiv:2611.00126v1, §4, p. 10) negatively by deleting codewords from binary cubes. For every power of two d ≥ 64, we construct at least 2^(2^(d/2)) pairwise nonisomorphic connected bipartite graphs of diameter d with the same three distance eigenvalues including multiplicities, middle eigenvalue zero and exactly d+1 distinct transmissions. Their distance kernels are orthogonal to the all-ones vector, answering Eriksson's OP1. For OP3, halved cubes already give infinitely many primitive transmission-regular graphs at ratio c/n = 1/4. Deleting the entire code gives a family at c/n = 1/2, where −c is the negative distance eigenvalue and n the order.
+By enumerating degree multiplicities, we answer Suil O's question (arXiv:2611.00126v1, §4, p. 10) affirmatively in diameter two through order 100, complementing Ma and Zhang's negative answer in general (version 2, Theorem 1, published 25 December 2026). In this range O's G₃₆ and G₅₅ are the only connected simple graphs with unequal transmissions and exactly three distinct distance eigenvalues whose middle value is zero. We recover both graphs from common neighbour counts. In version 2, Ma and Zhang delete codewords from binary cubes to obtain, for each power of two d ≥ 64, at least 2^(2^(d/2)) nonisomorphic connected bipartite graphs of diameter d with d+1 distinct transmissions and a common distance spectrum of three distinct values, the middle one zero. Also in version 2, Ma and Zhang show that the all-ones vector is orthogonal to the kernel of each resulting distance matrix (Eriksson's OP1) and give two infinite families of Cartesian-indecomposable transmission-regular graphs (OP3). Halved cubes already realize c/n=1/4 and full code deletion gives c/n=1/2, where −c is the negative distance eigenvalue and n the order.
 
 - PDF: [frozen public file](paper.pdf)
-- DOI: [https://doi.org/10.5281/zenodo.25618033](https://doi.org/10.5281/zenodo.25618033)
-- Concept DOI: [https://doi.org/10.5281/zenodo.25618032](https://doi.org/10.5281/zenodo.25618032)
 - License: CC-BY-4.0
-- Version: 2
-- Mathesis record: [suil-o-2026-nonregular-distance-spectrum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=2)
+- Version: 4
+- Mathesis record: [suil-o-2026-nonregular-distance-spectrum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A negative answer to Suil O's question on three distance eigenvalues. Mathesis, version 2. https://doi.org/10.5281/zenodo.25618033
+Haobo Ma, Wenlin Zhang (2026). A diameter-two classification through order 100 extending Ma and Zhang's answer to Suil O's question on three distance eigenvalues. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/suil-o-2026-nonregular-distance-spectrum?version=4
 
 ## Statement progress
 
@@ -24,6 +22,7 @@ Haobo Ma, Wenlin Zhang (2026). A negative answer to Suil O's question on three d
 | Lemma (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean) | No public receipt |
 | Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean) | No public receipt |
 | Corollary (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean) | No public receipt |
+| Theorem (s6) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/SpectralGraph/SuilODistanceSpectrum/Refutation.lean) | No public receipt |
 
 ## Prove a result from this paper
 

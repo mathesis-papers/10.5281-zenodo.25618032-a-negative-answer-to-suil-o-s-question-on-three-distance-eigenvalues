@@ -1,4 +1,4 @@
-"""Integer checks for Sections 4 and 6. Python 3.8 or later."""
+"""Integer checks for Sections 4 and 7. Python 3.8 or later."""
 from math import comb, factorial
 
 
